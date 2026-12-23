@@ -1,4 +1,3 @@
-package pitt;
 public class test{
     public void msg(){
     System.out.println("practicing public modifier");

@@ -1,4 +1,4 @@
-package pit;
+
 class test{
     private void msg(){
         System.out.println("practicing private modifier");
